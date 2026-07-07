@@ -1,0 +1,315 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+/*
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+BODY
+background-image: linear-gradient(to bottom, rgb(92, 92, 92), rgba(95, 95, 95, 0.541));
+ 
+HEADER
+background-color: rgb(53, 53, 53); 
+
+H1 do HEARDER
+font-family: 'Times New Roman', Times, serif;
+background-image: linear-gradient(to top, rgb(214, 16, 16),rgb(192, 118, 28), rgb(197, 196, 196), white);
+-webkit-background-clip: text;
+background-clip: text;
+
+Torna a cor da fonte transparente 
+-webkit-text-fill-color: transparent;
+
+footer
+background-color: rgb(53, 53, 53);
+
+link do footer
+font-family: 'Courier New', Courier, monospace;
+
+lista
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+Fonte do Paragrafo
+font-family: "Rubik", sans-serif;
+
+Fonte do H1
+font-family: "Cinzel", serif;
+
+Font-Family usadas
+font-family: "Rubik", sans-serif;
+font-family: "Cinzel", serif;
+font-family: 'Courier New', Courier, monospace;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+Cores usadas
+#e07e3c;
+#A34111;
+background-color: rgb(53, 53, 53);
+
+Hover : cor do link do header
+#fc6603;
+*/
+
+body {
+    background-image: linear-gradient(to bottom, rgb(92, 92, 92), rgba(95, 95, 95, 0.541));
+}
+
+body::selection {
+    color: black;
+    background-color: #b63636;
+}
+
+p {
+    text-wrap: pretty; /* melhora a quebra na última linha. */
+    text-indent: 20px;
+    margin: 5px;
+    font-size: 1.1em;
+    font-variant: small-caps; 
+    font-family: "Rubik", sans-serif;
+    text-align: justify;    
+    hyphens: auto;          /* Adiciona hífens automaticamente para quebrar palavras longas */
+    -webkit-hyphens: auto;  /* Garante que funcione no Chrome/Safari */
+    line-height: 1.8;
+}
+
+h1 {
+    font-family: "Cinzel", serif;
+}
+
+h2 {
+    font-family: "Cinzel";
+    font-weight: bold;
+    margin: 10px 5px 5px 5px;
+    text-align: center;
+}
+
+a {
+    color: #e07e3c;;
+    text-decoration: none;
+}
+
+img {
+    height: 320px;
+    width: 200px;
+}
+
+hr {
+    border: none;                /* Remove a borda padrão */
+    background-color: #000000;  /* Define a cor (ex: vermelho) */
+    height: 2px;                 /* Define a espessura da linha */
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(53, 53, 53);
+    border-radius: 0px 0px 5px 5px; 
+}
+
+#home {
+    font-size: 3em;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: linear-gradient(to top, rgb(214, 16, 16),rgb(192, 118, 28), rgb(197, 196, 196), white);
+    
+    /* Faz o background aparecer apenas no texto */
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* Torna a cor da fonte transparente */
+    -webkit-text-fill-color: transparent;
+}
+
+header nav {
+    text-align: right;
+    margin-top: 30px;
+}
+
+nav > a {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #e07e3c;
+    margin-left: 20px;
+}
+
+header a:hover {
+    color: #fc6603;
+    font-weight: bold;
+    text-shadow: 0px 1px 10px rgb(255, 255, 255);
+}
+
+main h1 {
+    color: white;
+    background-color: #A34111;;
+}
+
+main {
+    background-color: white;
+    margin: 80px 80px 0px 80px;
+    padding-bottom: 5px;
+}
+
+.titulos {
+    display: block; 
+    width: 100%; /* Ocupa toda a largura da section */
+    text-align: center;
+    font-family: "Cinzel", serif;
+    font-size: 2.5em;
+    margin: 20px 0;
+    padding: 15px 0;
+}
+
+.container-flex {
+    display: flex;
+    column-gap: 20px;
+    justify-content: center; /* Centraliza os cards horizontalmente */
+    margin: 40px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.cartas {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 4px 3px 8px rgba(0, 0, 0, 0.1);
+    justify-content: center; /* Centraliza o parágrafo no container */
+}
+
+.cartas p {
+    text-align: center;
+    text-indent: 0px;
+}
+
+.personagens {
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    width: 400px;
+    border-radius: 0px 0px 10px 10px;
+    box-shadow: 4px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cartas:hover , .personagens:hover {
+    transform: scale(1.03);
+}
+
+aside {
+    background-color: white;
+    margin: 0px 80px 20px 80px;
+    
+}
+
+#extra {
+    font-family: "Cinzel";
+    color: white;
+    background-color: #A34111;
+    text-align: center;
+    padding: 10px 0;
+}
+
+aside nav {
+    margin: 0px 50px;
+}
+
+nav ul { 
+    font-size: 1.2em;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Mantém as 3 colunas */
+    gap: 0px; /* Diminua este valor para aproximar os itens (ex: de 30px para 10px) */
+    list-style-type: none;
+    padding: 10px;
+    margin: 10px auto;
+    align-items: center;
+    word-wrap: normal;
+    font-family: monospace;
+    font-weight: normal;
+    text-align: left;
+    columns: 2;
+    list-style-type: none;
+}
+
+nav li:hover {
+    color: #A34111;
+    font-weight: bold;
+    transform: scale(1.03);
+}
+
+nav ul > li {
+    padding: 15px 0px 15px 1px;
+    
+}
+
+footer {
+    padding: 10px 0px  30px 0px;
+    text-align: center;
+    background-color: rgb(53, 53, 53);
+}
+
+#criador {
+    text-align: center;
+    font-family: 'Rubik';
+    font-size: 1.2em;
+    font-variant: normal; 
+    color: white;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+footer a {
+    color: #e07e3c;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+footer a:hover {
+    color: #A34111;
+    font-weight: bold;
+}
+
+#social {
+    margin: auto;
+    background-color: white;
+    box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.452);
+    border-radius: 15px;
+    width: 400px;
+}
+
+#social h3 {
+    font-size: 1.2em;
+    font-family: 'Rubik';
+    font-weight: normal;
+    padding: 10px 10px 0px 10px;
+    color: #e07e3c;
+}
+
+#social ul {
+    margin: 10px;
+    padding-bottom: 10px;
+    list-style-position: inside;
+    text-align: justify;
+}
+
+#social ul > li {
+    margin: 10px 0px 10px 20px;
+}
+
+ul {
+    list-style-position: inside;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
